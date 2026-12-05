@@ -122,12 +122,10 @@ A hands-on project exploring modern web application development and implementati
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=huzaifamw&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huzaifamw&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+<img height="180" src="https://raw.githubusercontent.com/huzaifamw/huzaifamw/main/assets/github-stats.svg" alt="GitHub overview statistics"/>
+<img height="180" src="https://raw.githubusercontent.com/huzaifamw/huzaifamw/main/assets/top-languages.svg" alt="Most used programming languages"/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=huzaifamw&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-<img width="90%" src="https://github-profile-trophy.vercel.app/?username=huzaifamw&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies"/>
 
 </div>
 
