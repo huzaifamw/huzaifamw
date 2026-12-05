@@ -118,17 +118,6 @@ A hands-on project exploring modern web application development and implementati
 [![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/huzaifamw/StockX)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://stock-x-pied.vercel.app)
 
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://raw.githubusercontent.com/huzaifamw/huzaifamw/main/assets/github-stats.svg" alt="GitHub overview statistics"/>
-<img height="180" src="https://raw.githubusercontent.com/huzaifamw/huzaifamw/main/assets/top-languages.svg" alt="Most used programming languages"/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=huzaifamw&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-</div>
-
 ## 🎯 What I'm Focusing On
 
 - Strengthening Python, SQL, and programming fundamentals.
